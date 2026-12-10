@@ -1,0 +1,69 @@
+/* CS 105 STUDENT STARTER: Add your own CSS rules below. */
+
+/* Example element selector: affects the entire visible page. */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f5fa;
+    line-height: 1.5;
+    max-width: 950px;
+    margin: 24px auto;
+    padding: 0 18px;
+
+}
+
+header { text-align: center; }
+h1 { color: #163e65; }
+nav { 
+    background-color: #163e65; 
+    padding: 14px; 
+    text-align: center; 
+}
+nav a { color: white; margin: 0 20px; text-decoration: none; }
+
+.panel {
+  background-color: white;
+  border: 1px solid #c6d8e9;
+  padding: 20px;
+  margin-top: 18px;
+}
+
+.project-card {
+  background-color: #eaf3fb;
+  border: 1px solid #aac4d8;
+  padding: 14px;
+}
+.project-row { 
+    display: flex; 
+    gap: 24px; 
+    flex-wrap: wrap; 
+}
+
+.project-card { flex: 1 1 240px; }
+
+img { max-width: 100%; height: auto; }
+
+@media (max-width: 600px) {
+  nav a {
+    display: block;
+    margin: 6px 0;
+  }
+  .project-row { display: block; }
+  .project-card { margin-bottom: 12px; }
+}
+
+
+/* TODO 1: Style header with background-color, color, text-align, padding. */
+
+/* TODO 2: Style nav links and headings. */
+
+/* TODO 3: Create a class selector .panel for portfolio sections. */
+
+/* TODO 4: Create a class selector .project-card with border, padding, margin. */
+
+/* TODO 5: Experiment with display:flex, gap, and flex-wrap for project cards. */
+
+/* TODO 6: Style images so they fit smaller screens. */
+
+/* TODO 7: Add a simple @media rule for mobile screen widths. */
+
+/* ABOVE ARE JUST GUIDELINES, YOU CAN DESIGN YOUR OWN WEBPAGES WITH YOUR PREFERRED CSS RULES*/
